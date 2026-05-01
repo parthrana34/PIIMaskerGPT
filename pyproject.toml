@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pii-masker-gpt"
+version = "0.1.0"
+description = "A hybrid PII detection, masking, and unmasking library using spaCy and regex."
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "MIT" }
+keywords = ["pii", "masking", "privacy", "nlp", "spacy"]
+authors = [
+  { name = "PII Masker GPT", email = "support@example.com" }
+]
+dependencies = [
+  "spacy>=3.0.0",
+  "regex>=2021.11.10"
+]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+]
+
+[project.scripts]
+pii-masker = "pii_masker:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["pii_masker*"]
